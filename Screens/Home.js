@@ -122,7 +122,7 @@ function DeveloperInfoDisplay(){
 					textAlign:"center",
 					marginBottom:0,
 				}}>
-				Designed and Developed {"\n"}by {"\n"}Shivam Jaiswal{"\n"}with
+				Designed and Developed {"\n"}by {"\n"}Smriti Gupta{"\n"}with
 			</Text>
 			<MaterialCommunityIcons 
 				onPress={() => IconClicked()}
